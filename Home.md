@@ -1,3 +1,3 @@
-Welcome to the CGT_BattleNoiseSummonSystem wiki!
+Welcome to the CGT RMMV Plugins Wiki!
 
 
